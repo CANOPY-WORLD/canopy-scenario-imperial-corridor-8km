@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "kind": "canopy.scenario-data",
   "scenario_id": "imperial_corridor_8km",
-  "title": "Imperial Corridor, London \u2014 8 km \u00d7 8 km",
+  "title": "Imperial Corridor, London — 8 km × 8 km",
   "canopy": "https://github.com/CANOPY-WORLD/canopy",
   "viewer_url": "https://canopy-world.github.io/canopy/viewer/3d/?scene=imperial_corridor_8km",
   "snapshots": [
@@ -78,6 +78,13 @@
       "manifest": "snapshots/london-health-replay-20261126/manifest.json",
       "sha256": "023cdbea1de7e2d87916f548329e7959f64cc952da35b186884b54bf1cd19ada",
       "bytes": 298443490,
+      "files": 1497
+    },
+    {
+      "id": "london-tube-stations-180-20261202",
+      "manifest": "snapshots/london-tube-stations-180-20261202/manifest.json",
+      "sha256": "acdf3a14c2ace563e288eda20ad9cf2710bbaf0fb6ea8ae12eb2730c7bef594d",
+      "bytes": 311352525,
       "files": 1497
     }
   ]
