@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "kind": "canopy.scenario-data",
   "scenario_id": "imperial_corridor_8km",
-  "title": "Imperial Corridor, London \u2014 8 km \u00d7 8 km",
+  "title": "Imperial Corridor, London — 8 km × 8 km",
   "canopy": "https://github.com/CANOPY-WORLD/canopy",
   "viewer_url": "https://canopy-world.github.io/canopy/viewer/3d/?scene=imperial_corridor_8km",
   "snapshots": [
@@ -79,6 +79,13 @@
       "sha256": "023cdbea1de7e2d87916f548329e7959f64cc952da35b186884b54bf1cd19ada",
       "bytes": 298443490,
       "files": 1497
+    },
+    {
+      "id": "london-walking-064-r02-transparent-letters",
+      "manifest": "snapshots/london-walking-064-r02-transparent-letters/manifest.json",
+      "bytes": 308529628,
+      "files": 1497,
+      "sha256": "95741f96bab27bff220bd1cd4aea3d9d743749333b7194e9f1e0a83ed4ce497e"
     }
   ]
 }
