@@ -93,6 +93,13 @@
       "sha256": "6a807455cfc195f0a30085e89afb0e8ded27eb70efd39f522ee86ceb86b6c508",
       "bytes": 346905282,
       "files": 1521
+    },
+    {
+      "id": "london-white-city-exteriors-v19-20261213",
+      "manifest": "snapshots/london-white-city-exteriors-v19-20261213/manifest.json",
+      "sha256": "6ba1879879dea85dca1aeaf06abaf00076e2000e2435979e68029a96f8744344",
+      "bytes": 355109943,
+      "files": 1521
     }
   ]
 }
