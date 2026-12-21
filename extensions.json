@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km-extensions",
+  "revision": "11b71e2d04685bd94b2930ce2fea1b59e5dd853a",
+  "website": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km-extensions/",
+  "snapshots": [
+    {
+      "id": "london-tube-stations-180-20261202",
+      "manifest": "snapshots/london-tube-stations-180-20261202/manifest.json",
+      "sha256": "acdf3a14c2ace563e288eda20ad9cf2710bbaf0fb6ea8ae12eb2730c7bef594d",
+      "bytes": 311352525,
+      "files": 1497
+    }
+  ]
+}

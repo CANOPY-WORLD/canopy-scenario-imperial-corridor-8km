@@ -94,3 +94,9 @@ The field uses frozen recorded 3D wind and new SUMO emissions; it is not observe
 ### Regional Tube snapshot provenance
 
 The six Underground resources from [PR #6](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km/pull/6) are preserved in [the combined release](snapshots/london-complete-tube53-20261125/manifest.json) with their original sizes, routes and hashes. Use that release for the historical 53-station integration. The earlier proposal referenced superseded flood data and is not a separate published snapshot.
+
+## Optional releases on the extension site
+
+The [extension catalogue](extensions.json) pins a separate Pages host. The original manifests, checksums and inherited paths are preserved there. Neither release changes the active White City scenario.
+
+- [london-tube-stations-180-20261202](https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km-extensions/snapshots/london-tube-stations-180-20261202/manifest.json) from [PR #18](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km/pull/18)
