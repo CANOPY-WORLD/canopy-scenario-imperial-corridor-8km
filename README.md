@@ -90,3 +90,14 @@ The field uses frozen recorded 3D wind and new SUMO emissions; it is not observe
 ### Synthetic city Health replay (26 November 2026)
 
 `london-health-replay-20261126` adds a losslessly compressed, explicitly synthetic South Kensington Health recording (668 retained samples), presentation settings and provenance. The shared scene declares the recording; other city resources reuse their exact existing snapshot hashes. The route, modelled crossing waits and native missing values are unchanged. This is a recorded experimental illustration, not participant data or a clinically validated result. Route calculation is not hosted.
+
+### Regional Tube snapshot provenance
+
+The six Underground resources from [PR #6](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km/pull/6) are preserved in [the combined release](snapshots/london-complete-tube53-20261125/manifest.json) with their original sizes, routes and hashes. Use that release for the historical 53-station integration. The earlier proposal referenced superseded flood data and is not a separate published snapshot.
+
+## Optional releases on the extension site
+
+The [extension catalogue](extensions.json) pins a separate Pages host. The original manifests, checksums and inherited paths are preserved there. Neither release changes the active White City scenario.
+
+- [london-tube-stations-180-20261202](https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km-extensions/snapshots/london-tube-stations-180-20261202/manifest.json) from [PR #18](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km/pull/18)
+- [london-walking-064-r02-transparent-letters](https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km-extensions/snapshots/london-walking-064-r02-transparent-letters/manifest.json) from [PR #19](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km/pull/19)
