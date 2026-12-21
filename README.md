@@ -100,3 +100,4 @@ The six Underground resources from [PR #6](https://github.com/CANOPY-WORLD/canop
 The [extension catalogue](extensions.json) pins a separate Pages host. The original manifests, checksums and inherited paths are preserved there. Neither release changes the active White City scenario.
 
 - [london-tube-stations-180-20261202](https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km-extensions/snapshots/london-tube-stations-180-20261202/manifest.json) from [PR #18](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km/pull/18)
+- [london-walking-064-r02-transparent-letters](https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km-extensions/snapshots/london-walking-064-r02-transparent-letters/manifest.json) from [PR #19](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km/pull/19)
